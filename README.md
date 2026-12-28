@@ -9,7 +9,7 @@ Camera delay. In an 8 m/s wind, 90% of simulated landings hit the mark with 100 
 
 ## Try it yourself
 
-Download the repo (Code, then Download ZIP) and open `index.html`. Nothing to install.
+**Live page:** https://nagpalkrishna5.github.io/drone-dock-landing-sim/
 
 ![The full page](page.png)
 
