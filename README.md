@@ -23,4 +23,4 @@ Camera delay. In an 8 m/s wind, 90% of simulated landings hit the mark with 100 
 
 The drone is a point mass with a simple controller. Gusts, drag and camera noise are assumptions, so the percentages will not match a real drone.
 
-By Krishna Nagpal. Independent work, not affiliated with AlgoFET.
+By Krishna. Independent work, not affiliated with AlgoFET.
